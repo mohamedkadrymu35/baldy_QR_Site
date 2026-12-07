@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+
+# Secrets & Environment
+.env
+shared/js/config.js
+
+
+**/.env
+**/.env.*
+**/node_modules/
+**/.vercel/
+**/dist/
+**/build/
+**/uploads/
+shared/js/config.js
+*.bak
+.DS_Store
